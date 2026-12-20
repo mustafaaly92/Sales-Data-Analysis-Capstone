@@ -29,6 +29,5 @@ End-to-end sales data analysis project covering data cleaning, preparation, SQL 
 ## Contact
 - **Name:** Mustafa Ali Mahmoud El-Barbary
 - **Role:** Junior Data Analyst | BI & Reporting Specialist
-- E-mail: mustafa.aly92@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/mustafa-aly-b38236103/
 - **Email:** mustafa.aly92@gmail.com
