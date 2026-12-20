@@ -1,2 +1,2 @@
-![Sales Dashboard](Dashboard/dashboard.png)
+![Sales Dashboard](Dashboard/dashboard1.jpg)
 
